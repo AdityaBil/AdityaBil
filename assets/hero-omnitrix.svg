@@ -1,0 +1,287 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="368" viewBox="0 0 1200 368" role="img" aria-labelledby="hero-title hero-desc">
+  <title id="hero-title">Aditya Bilgaiyan — Omnitrix OS GitHub Profile Banner</title>
+  <desc id="hero-desc">Ben 10 Omnitrix themed animated header banner for Aditya Bilgaiyan, Machine Learning Engineer.</desc>
+
+  <defs>
+    <!-- Canvas & surface gradients -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090f0c"/>
+      <stop offset="52%" stop-color="#060a08"/>
+      <stop offset="100%" stop-color="#0c1510"/>
+    </linearGradient>
+
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2e5c39" stop-opacity="0.95"/>
+      <stop offset="48%" stop-color="#172b1e" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#5eff1c" stop-opacity="0.65"/>
+    </linearGradient>
+
+    <radialGradient id="dialAura" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#5eff1c" stop-opacity="0.28"/>
+      <stop offset="42%" stop-color="#2ad61a" stop-opacity="0.11"/>
+      <stop offset="75%" stop-color="#00e5a0" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="leftGlow" cx="18%" cy="40%" r="48%">
+      <stop offset="0%" stop-color="#1e4a2a" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="nameGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d7ffb3"/>
+      <stop offset="55%" stop-color="#6aff26"/>
+      <stop offset="100%" stop-color="#00e5a0"/>
+    </linearGradient>
+
+    <linearGradient id="accentBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#5eff1c"/>
+      <stop offset="60%" stop-color="#00e5a0"/>
+      <stop offset="100%" stop-color="#00e5a0" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Omnitrix metal casing & glowing core -->
+    <radialGradient id="bezelMetal" cx="35%" cy="28%" r="72%">
+      <stop offset="0%" stop-color="#3a4c41"/>
+      <stop offset="48%" stop-color="#18221d"/>
+      <stop offset="100%" stop-color="#0b100d"/>
+    </radialGradient>
+
+    <radialGradient id="plateDark" cx="40%" cy="30%" r="75%">
+      <stop offset="0%" stop-color="#18211c"/>
+      <stop offset="100%" stop-color="#050806"/>
+    </radialGradient>
+
+    <radialGradient id="coreGreen" cx="50%" cy="50%" r="54%">
+      <stop offset="0%" stop-color="#d4ff8f"/>
+      <stop offset="32%" stop-color="#66ff1c"/>
+      <stop offset="72%" stop-color="#22c726"/>
+      <stop offset="100%" stop-color="#0a5a18"/>
+    </radialGradient>
+
+    <linearGradient id="glassSheen" x1="20%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.34"/>
+      <stop offset="42%" stop-color="#d9ffbe" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="scanSweep" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#5eff1c" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#5eff1c" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#5eff1c" stop-opacity="0"/>
+    </linearGradient>
+
+    <filter id="glowSoft" x="-45%" y="-45%" width="190%" height="190%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="glowStrong" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="9" result="b1"/>
+      <feGaussianBlur stdDeviation="3" result="b2"/>
+      <feMerge>
+        <feMergeNode in="b1"/>
+        <feMergeNode in="b2"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <pattern id="dotGrid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.9" fill="#5eff1c" fill-opacity="0.11"/>
+    </pattern>
+
+    <clipPath id="cardClip">
+      <rect x="2" y="2" width="1196" height="364" rx="22"/>
+    </clipPath>
+
+    <clipPath id="dialClip">
+      <circle cx="0" cy="0" r="76"/>
+    </clipPath>
+  </defs>
+
+  <!-- Main Card Frame -->
+  <g clip-path="url(#cardClip)">
+    <rect x="2" y="2" width="1196" height="364" rx="22" fill="url(#bgGrad)"/>
+    <rect x="2" y="2" width="1196" height="364" fill="url(#dotGrid)"/>
+    <rect x="2" y="2" width="1196" height="364" fill="url(#leftGlow)"/>
+
+    <!-- Subtle diagonal architectural bands -->
+    <polygon points="560,0 680,0 440,368 320,368" fill="#5eff1c" fill-opacity="0.018"/>
+    <polygon points="730,0 755,0 515,368 490,368" fill="#00e5a0" fill-opacity="0.022"/>
+
+    <!-- Dial ambient bloom -->
+    <circle cx="956" cy="184" r="230" fill="url(#dialAura)">
+      <animate attributeName="r" values="215;242;215" dur="4.6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.88;1;0.88" dur="4.6s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Gentle vertical scan beam -->
+    <rect x="0" y="-90" width="1200" height="72" fill="url(#scanSweep)">
+      <animate attributeName="y" values="-90;420" dur="8.5s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Subtle top highlight bevel -->
+    <line x1="90" y1="3" x2="1110" y2="3" stroke="#9dff6b" stroke-opacity="0.22" stroke-width="1"/>
+  </g>
+
+  <!-- Outer rounded border -->
+  <rect x="2" y="2" width="1196" height="364" rx="22" fill="none" stroke="url(#borderGrad)" stroke-width="1.5"/>
+
+  <!-- Corner HUD calibration brackets -->
+  <g stroke="#5eff1c" stroke-opacity="0.55" stroke-width="2" fill="none" stroke-linecap="square">
+    <path d="M 22 42 L 22 22 L 42 22"/>
+    <path d="M 1158 22 L 1178 22 L 1178 42"/>
+    <path d="M 22 326 L 22 346 L 42 346"/>
+    <path d="M 1158 346 L 1178 346 L 1178 326"/>
+  </g>
+
+  <!-- Top-right coordinates -->
+  <text x="1148" y="30" text-anchor="end" fill="#689177" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', 'SF Mono', Consolas, monospace" font-size="10" letter-spacing="1.5">SECTOR 001  //  JAIPUR, IN  //  26.91°N 75.78°E</text>
+
+  <!-- Left Content Zone -->
+  <g>
+    <!-- Active status pill -->
+    <rect x="66" y="42" width="322" height="28" rx="14" fill="#0d1b12" stroke="#2c5938" stroke-width="1"/>
+    <circle cx="84" cy="56" r="4" fill="#5eff1c" filter="url(#glowSoft)">
+      <animate attributeName="opacity" values="1;0.45;1" dur="2.1s" repeatCount="indefinite"/>
+    </circle>
+    <text x="98" y="60" fill="#a8f596" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', 'SF Mono', Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1.4">OMNITRIX ACTIVE  ·  IT'S HERO TIME</text>
+
+    <!-- Display Name -->
+    <text x="64" y="138" fill="#f2fdf5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="60" font-weight="800" letter-spacing="2">ADITYA</text>
+    <text x="64" y="196" fill="url(#nameGrad)" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="60" font-weight="800" letter-spacing="2">BILGAIYAN</text>
+
+    <!-- Accent hairline -->
+    <rect x="66" y="211" width="190" height="3" rx="1.5" fill="url(#accentBar)"/>
+
+    <!-- Role Line -->
+    <text x="66" y="244" fill="#c7e3cf" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="500" letter-spacing="0.4">
+      Machine Learning Engineer<tspan fill="#5eff1c" dx="11">·</tspan><tspan dx="11">Financial ML</tspan><tspan fill="#5eff1c" dx="11">·</tspan><tspan dx="11">Deep Learning &amp; LLMs</tspan>
+    </text>
+
+    <!-- Terminal prompt capsule -->
+    <rect x="66" y="264" width="486" height="42" rx="10" fill="#070d0a" stroke="#1f3b28" stroke-width="1.2"/>
+    <circle cx="88" cy="285" r="3.5" fill="#5eff1c" fill-opacity="0.85"/>
+    <text x="102" y="289" fill="#5eff1c" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', 'SF Mono', Consolas, monospace" font-size="13.5" font-weight="700">$</text>
+    <text x="118" y="289" fill="#d9f7e1" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', 'SF Mono', Consolas, monospace" font-size="13">transform --form=alien_x --mode="data_to_deployment"</text>
+    <rect x="525" y="277" width="8" height="16" rx="1" fill="#5eff1c">
+      <animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.48;0.5;0.98;1" dur="1.15s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Bottom metadata line -->
+    <text x="66" y="336" fill="#638770" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', 'SF Mono', Consolas, monospace" font-size="10.5" letter-spacing="1.4">
+      BIT MESRA, JAIPUR<tspan fill="#2d573a" dx="12">//</tspan><tspan dx="12">@AdityaBil</tspan><tspan fill="#2d573a" dx="12">//</tspan><tspan dx="12">CODON STREAM: 1,000,912 FORMS</tspan>
+    </text>
+  </g>
+
+  <!-- Right Focal Point: Precision Animated Omnitrix Dial -->
+  <g transform="translate(956, 188) scale(0.92)">
+    <!-- Outer faint orbit rings -->
+    <circle cx="0" cy="0" r="154" fill="none" stroke="#1e3c28" stroke-width="1" stroke-dasharray="4 10"/>
+    <circle cx="0" cy="0" r="142" fill="none" stroke="#5eff1c" stroke-opacity="0.18" stroke-width="1"/>
+
+    <!-- Static compass calibration ticks (12 major) -->
+    <g stroke="#468a52" stroke-opacity="0.65" stroke-width="1.5" stroke-linecap="round">
+      <line x1="0" y1="-150" x2="0" y2="-139"/>
+      <line x1="0" y1="139" x2="0" y2="150"/>
+      <line x1="-150" y1="0" x2="-139" y2="0"/>
+      <line x1="139" y1="0" x2="150" y2="0"/>
+      <line x1="75" y1="-129.9" x2="69.5" y2="-120.4"/>
+      <line x1="129.9" y1="-75" x2="120.4" y2="-69.5"/>
+      <line x1="129.9" y1="75" x2="120.4" y2="69.5"/>
+      <line x1="75" y1="129.9" x2="69.5" y2="120.4"/>
+      <line x1="-75" y1="129.9" x2="-69.5" y2="120.4"/>
+      <line x1="-129.9" y1="75" x2="-120.4" y2="69.5"/>
+      <line x1="-129.9" y1="-75" x2="-120.4" y2="-69.5"/>
+      <line x1="-75" y1="-129.9" x2="-69.5" y2="-120.4"/>
+    </g>
+
+    <!-- Slowly rotating outer tactical segmented ring -->
+    <g>
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="36s" repeatCount="indefinite"/>
+      <circle cx="0" cy="0" r="127" fill="none" stroke="#1e3828" stroke-width="8" stroke-dasharray="140 60"/>
+      <circle cx="0" cy="0" r="127" fill="none" stroke="#5eff1c" stroke-opacity="0.72" stroke-width="1.8" stroke-dasharray="48 152"/>
+      <!-- 4 glowing arc markers -->
+      <circle cx="0" cy="-127" r="3" fill="#5eff1c" filter="url(#glowSoft)"/>
+      <circle cx="127" cy="0" r="2.6" fill="#00e5a0"/>
+      <circle cx="0" cy="127" r="3" fill="#5eff1c" filter="url(#glowSoft)"/>
+      <circle cx="-127" cy="0" r="2.6" fill="#00e5a0"/>
+    </g>
+
+    <!-- Counter-rotating inner 10-form selector ring -->
+    <g>
+      <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="28s" repeatCount="indefinite"/>
+      <circle cx="0" cy="0" r="109" fill="none" stroke="#2d5939" stroke-width="1.2" stroke-dasharray="18 10"/>
+      <!-- 10 tiny pips representing the Original 10 -->
+      <g fill="#5eff1c">
+        <circle cx="0" cy="-109" r="2.4"/>
+        <circle cx="64.1" cy="-88.2" r="1.9" fill-opacity="0.7"/>
+        <circle cx="103.7" cy="-33.7" r="1.9" fill-opacity="0.7"/>
+        <circle cx="103.7" cy="33.7" r="2.4" fill="#00e5a0"/>
+        <circle cx="64.1" cy="88.2" r="1.9" fill-opacity="0.7"/>
+        <circle cx="0" cy="109" r="2.4"/>
+        <circle cx="-64.1" cy="88.2" r="1.9" fill-opacity="0.7"/>
+        <circle cx="-103.7" cy="33.7" r="1.9" fill-opacity="0.7"/>
+        <circle cx="-103.7" cy="-33.7" r="2.4" fill="#00e5a0"/>
+        <circle cx="-64.1" cy="-88.2" r="1.9" fill-opacity="0.7"/>
+      </g>
+    </g>
+
+    <!-- Metallic outer Omnitrix housing -->
+    <circle cx="0" cy="0" r="96" fill="url(#bezelMetal)" stroke="#2c4936" stroke-width="2"/>
+    <circle cx="0" cy="0" r="89" fill="#0a0f0c" stroke="#182a1e" stroke-width="1.5"/>
+
+    <!-- Four diagonal clamp prongs (classic Omnitrix bezel silhouette) -->
+    <g fill="#2b3d33" stroke="#4f7c59" stroke-opacity="0.55" stroke-width="1">
+      <rect x="-11" y="-98" width="22" height="14" rx="4" transform="rotate(45)"/>
+      <rect x="-11" y="-98" width="22" height="14" rx="4" transform="rotate(135)"/>
+      <rect x="-11" y="-98" width="22" height="14" rx="4" transform="rotate(225)"/>
+      <rect x="-11" y="-98" width="22" height="14" rx="4" transform="rotate(315)"/>
+    </g>
+
+    <!-- Glowing neon rim ring around faceplate -->
+    <circle cx="0" cy="0" r="79" fill="none" stroke="#5eff1c" stroke-width="2" stroke-opacity="0.78" filter="url(#glowSoft)">
+      <animate attributeName="stroke-opacity" values="0.55;0.98;0.55" dur="3.4s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Omnitrix Faceplate: Clipped Hourglass Core -->
+    <g clip-path="url(#dialClip)">
+      <!-- Luminous green hourglass base -->
+      <circle cx="0" cy="0" r="76" fill="url(#coreGreen)">
+        <animate attributeName="opacity" values="0.9;1;0.9" dur="3.4s" repeatCount="indefinite"/>
+      </circle>
+
+      <!-- Subtle radial energy pulse ring inside core -->
+      <circle cx="0" cy="0" r="14" fill="none" stroke="#e9ffc9" stroke-opacity="0.5" stroke-width="2">
+        <animate attributeName="r" values="8;78" dur="3.4s" repeatCount="indefinite"/>
+        <animate attributeName="stroke-opacity" values="0.65;0" dur="3.4s" repeatCount="indefinite"/>
+      </circle>
+
+      <!-- Left & Right Armored Obsidian Plates carving the iconic Hourglass -->
+      <path d="M -88 -86 L -50 -86 L -12 0 L -50 86 L -88 86 Z" fill="url(#plateDark)" stroke="#1f3526" stroke-width="2.2" stroke-linejoin="round"/>
+      <path d="M 88 -86 L 50 -86 L 12 0 L 50 86 L 88 86 Z" fill="url(#plateDark)" stroke="#1f3526" stroke-width="2.2" stroke-linejoin="round"/>
+
+      <!-- Crisp inner neon bevel along the hourglass waist -->
+      <path d="M -47 -72 L -11 0 L -47 72" fill="none" stroke="#b9ff85" stroke-opacity="0.82" stroke-width="1.6" stroke-linejoin="round"/>
+      <path d="M 47 -72 L 11 0 L 47 72" fill="none" stroke="#b9ff85" stroke-opacity="0.82" stroke-width="1.6" stroke-linejoin="round"/>
+
+      <!-- Curved top-left glass reflection -->
+      <ellipse cx="-24" cy="-36" rx="46" ry="26" fill="url(#glassSheen)" transform="rotate(-24 -24 -36)"/>
+    </g>
+
+    <!-- Crisp outer faceplate edge ring -->
+    <circle cx="0" cy="0" r="76" fill="none" stroke="#0b140e" stroke-width="2.5"/>
+    <circle cx="0" cy="0" r="76" fill="none" stroke="#6aff26" stroke-opacity="0.4" stroke-width="0.9"/>
+
+    <!-- Micro center energy dot -->
+    <circle cx="0" cy="0" r="2.2" fill="#f4ffe8" filter="url(#glowStrong)">
+      <animate attributeName="opacity" values="0.7;1;0.7" dur="2s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- Subtle label below dial -->
+  <text x="956" y="352" text-anchor="middle" fill="#638770" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', 'SF Mono', Consolas, monospace" font-size="10" letter-spacing="1.6">DIAL CALIBRATED  ·  NO TIMEOUT</text>
+</svg>

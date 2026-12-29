@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="224" viewBox="0 0 1200 224" role="img" aria-labelledby="dossier-title dossier-desc">
+  <title id="dossier-title">Plumbers Database — Operative Dossier for Aditya Bilgaiyan</title>
+  <desc id="dossier-desc">Identity card styled like a Ben 10 Plumbers HQ terminal summarizing Aditya Bilgaiyan's focus, base, and live Omnitrix DNA waveform.</desc>
+
+  <defs>
+    <linearGradient id="dBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b120f"/>
+      <stop offset="100%" stop-color="#070c09"/>
+    </linearGradient>
+    <linearGradient id="waveGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#198c24"/>
+      <stop offset="45%" stop-color="#5eff1c"/>
+      <stop offset="100%" stop-color="#00e5a0"/>
+    </linearGradient>
+    <filter id="waveGlow" x="-20%" y="-60%" width="140%" height="220%">
+      <feGaussianBlur stdDeviation="2.5" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <pattern id="scopeGrid" width="24" height="16" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 16" fill="none" stroke="#183022" stroke-width="0.7"/>
+    </pattern>
+  </defs>
+
+  <!-- Card Shell -->
+  <rect x="2" y="2" width="1196" height="220" rx="18" fill="url(#dBg)" stroke="#1e3828" stroke-width="1.4"/>
+
+  <!-- Header Strip -->
+  <path d="M 2 20 Q 2 2 20 2 L 1180 2 Q 1198 2 1198 20 L 1198 44 L 2 44 Z" fill="#0f1b15"/>
+  <line x1="2" y1="44" x2="1198" y2="44" stroke="#1e3828" stroke-width="1"/>
+
+  <!-- Plumber emblem micro-badge -->
+  <g transform="translate(34, 23)">
+    <circle cx="0" cy="0" r="8" fill="#0b1510" stroke="#5eff1c" stroke-width="1.3"/>
+    <circle cx="0" cy="0" r="3" fill="#5eff1c"/>
+  </g>
+  <text x="52" y="27" fill="#c7e8d0" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', 'SF Mono', Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="1.6">PLUMBERS DATABASE  //  OPERATIVE FILE #AB-010</text>
+
+  <rect x="978" y="12" width="194" height="22" rx="11" fill="#0c2015" stroke="#316b40" stroke-width="1"/>
+  <circle cx="994" cy="23" r="3.2" fill="#5eff1c">
+    <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="1006" y="26.5" fill="#9fffa0" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', 'SF Mono', Consolas, monospace" font-size="10" font-weight="600" letter-spacing="1.1">CLEARANCE: MAGISTER</text>
+
+  <!-- Left Column: Telemetry Fields -->
+  <g font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', 'SF Mono', Consolas, monospace" font-size="12">
+    <!-- Row 1 -->
+    <text x="34" y="80" fill="#638770" letter-spacing="1.2">CODENAME</text>
+    <text x="172" y="80" fill="#f0fdf4" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="14" font-weight="600">AdityaBil  <tspan fill="#5eff1c" font-size="12" font-family="'Cascadia Code', Consolas, monospace">(Aditya Bilgaiyan)</tspan></text>
+    <line x1="34" y1="92" x2="600" y2="92" stroke="#16291e" stroke-width="1"/>
+
+    <!-- Row 2 -->
+    <text x="34" y="116" fill="#638770" letter-spacing="1.2">HOMEWORLD</text>
+    <text x="172" y="116" fill="#e2f7e8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="14">Jaipur, India  ·  B.Tech CS @ BIT Mesra</text>
+    <line x1="34" y1="128" x2="600" y2="128" stroke="#16291e" stroke-width="1"/>
+
+    <!-- Row 3 -->
+    <text x="34" y="152" fill="#638770" letter-spacing="1.2">SPECIALTY</text>
+    <text x="172" y="152" fill="#e2f7e8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="14">Financial ML, Deep Learning, NLP &amp; LLMs</text>
+    <line x1="34" y1="164" x2="600" y2="164" stroke="#16291e" stroke-width="1"/>
+
+    <!-- Row 4 -->
+    <text x="34" y="188" fill="#638770" letter-spacing="1.2">DIRECTIVE</text>
+    <text x="172" y="188" fill="#b4e8bf" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="13.5">Explainable, scalable AI built outside the notebook.</text>
+  </g>
+
+  <!-- Center vertical divider -->
+  <line x1="628" y1="62" x2="628" y2="202" stroke="#1e3828" stroke-width="1"/>
+
+  <!-- Right Column: DNA Signal Scope + Micro Metrics -->
+  <g transform="translate(656, 62)">
+    <text x="0" y="14" fill="#638770" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', 'SF Mono', Consolas, monospace" font-size="10.5" letter-spacing="1.4">CODON STREAM  //  BIO-SIGNAL MONITOR</text>
+    <text x="510" y="14" text-anchor="end" fill="#5eff1c" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', 'SF Mono', Consolas, monospace" font-size="10.5" font-weight="600">LOCKED</text>
+
+    <!-- Waveform Scope Screen -->
+    <rect x="0" y="24" width="510" height="62" rx="10" fill="#050a08" stroke="#1f3b28" stroke-width="1.2"/>
+    <rect x="1" y="25" width="508" height="60" rx="9" fill="url(#scopeGrid)"/>
+
+    <!-- Base dim trace -->
+    <path d="M 10 55 L 72 55 L 86 55 L 98 46 L 108 65 L 122 33 L 136 75 L 148 55 L 182 55 L 222 55 L 234 40 L 246 70 L 258 29 L 270 76 L 284 55 L 330 55 L 352 55 L 366 47 L 378 63 L 392 34 L 404 72 L 418 55 L 500 55"
+          fill="none" stroke="#266335" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Animated glowing pulse trace -->
+    <path d="M 10 55 L 72 55 L 86 55 L 98 46 L 108 65 L 122 33 L 136 75 L 148 55 L 182 55 L 222 55 L 234 40 L 246 70 L 258 29 L 270 76 L 284 55 L 330 55 L 352 55 L 366 47 L 378 63 L 392 34 L 404 72 L 418 55 L 500 55"
+          fill="none" stroke="url(#waveGrad)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"
+          stroke-dasharray="150 540" filter="url(#waveGlow)">
+      <animate attributeName="stroke-dashoffset" from="690" to="0" dur="3.6s" repeatCount="indefinite"/>
+    </path>
+
+    <!-- 3 Compact Status Micro-Cards -->
+    <g transform="translate(0, 98)">
+      <rect x="0" y="0" width="160" height="44" rx="10" fill="#0d1712" stroke="#1e3828" stroke-width="1"/>
+      <text x="14" y="17" fill="#5e826b" font-family="'Cascadia Code', Consolas, monospace" font-size="9.5" letter-spacing="1.2">FAVORITE FORM</text>
+      <text x="14" y="34" fill="#d9ffd0" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="700">Alien X / Upgrade</text>
+
+      <rect x="175" y="0" width="160" height="44" rx="10" fill="#0d1712" stroke="#1e3828" stroke-width="1"/>
+      <text x="189" y="17" fill="#5e826b" font-family="'Cascadia Code', Consolas, monospace" font-size="9.5" letter-spacing="1.2">CERTIFICATION</text>
+      <text x="189" y="34" fill="#00e5a0" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="700">OCI AI &amp; GenAI</text>
+
+      <rect x="350" y="0" width="160" height="44" rx="10" fill="#0d1712" stroke="#1e3828" stroke-width="1"/>
+      <text x="364" y="17" fill="#5e826b" font-family="'Cascadia Code', Consolas, monospace" font-size="9.5" letter-spacing="1.2">BEYOND CODE</text>
+      <text x="364" y="34" fill="#f0fdf4" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="700">Cosmos &amp; Poetry</text>
+    </g>
+  </g>
+</svg>

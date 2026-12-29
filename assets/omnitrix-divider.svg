@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="40" viewBox="0 0 1200 40" role="img" aria-label="Omnitrix Section Divider">
+  <defs>
+    <linearGradient id="divLeft" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#173020" stop-opacity="0"/>
+      <stop offset="45%" stop-color="#285838" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#5eff1c" stop-opacity="0.95"/>
+    </linearGradient>
+    <linearGradient id="divRight" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#5eff1c" stop-opacity="0.95"/>
+      <stop offset="55%" stop-color="#285838" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#173020" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="miniCore" cx="50%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#d4ff8f"/>
+      <stop offset="45%" stop-color="#5eff1c"/>
+      <stop offset="100%" stop-color="#198c24"/>
+    </radialGradient>
+    <filter id="miniGlow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="2.5" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <clipPath id="miniClip">
+      <circle cx="0" cy="0" r="10.5"/>
+    </clipPath>
+  </defs>
+
+  <!-- Main fading lines -->
+  <line x1="30" y1="20" x2="564" y2="20" stroke="url(#divLeft)" stroke-width="1.5"/>
+  <line x1="636" y1="20" x2="1170" y2="20" stroke="url(#divRight)" stroke-width="1.5"/>
+
+  <!-- Tactical flank chevrons -->
+  <g fill="none" stroke="#39c924" stroke-opacity="0.65" stroke-width="1.4" stroke-linecap="round">
+    <path d="M 546 14 L 552 20 L 546 26"/>
+    <path d="M 554 14 L 560 20 L 554 26"/>
+    <path d="M 654 14 L 648 20 L 654 26"/>
+    <path d="M 646 14 L 640 20 L 646 26"/>
+  </g>
+
+  <!-- Center mini Omnitrix medallion -->
+  <g transform="translate(600, 20)">
+    <circle cx="0" cy="0" r="15" fill="#080e0b" stroke="#2f663e" stroke-width="1.2"/>
+    <circle cx="0" cy="0" r="11.5" fill="none" stroke="#5eff1c" stroke-opacity="0.65" stroke-width="1" filter="url(#miniGlow)">
+      <animate attributeName="stroke-opacity" values="0.45;0.95;0.45" dur="3s" repeatCount="indefinite"/>
+    </circle>
+    <g clip-path="url(#miniClip)">
+      <circle cx="0" cy="0" r="10.5" fill="url(#miniCore)"/>
+      <path d="M -13 -12 L -7 -12 L -1.8 0 L -7 12 L -13 12 Z" fill="#080d0a"/>
+      <path d="M 13 -12 L 7 -12 L 1.8 0 L 7 12 L 13 12 Z" fill="#080d0a"/>
+    </g>
+    <circle cx="0" cy="0" r="10.5" fill="none" stroke="#0b130e" stroke-width="1"/>
+  </g>
+</svg>
