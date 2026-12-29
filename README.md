@@ -33,15 +33,6 @@
 
 <img src="./assets/omnitrix-divider.svg" width="100%" alt="" />
 
-<br />
-
-<!-- ================= ACTIVE TRANSFORMATIONS (TECH STACK) ================= -->
-<img src="./assets/alien-roster.svg" width="100%" alt="Active Transformations — Ben 10 Tech Stack Matrix" />
-
-<br /><br />
-
-<img src="./assets/omnitrix-divider.svg" width="100%" alt="" />
-
 </div>
 
 <!-- ================= PLUMBER CASE FILES (FEATURED WORK) ================= -->
@@ -123,6 +114,15 @@
 
 <!-- ================= CONTRIBUTION SNAKE ================= -->
 <img src="https://raw.githubusercontent.com/AdityaBil/AdityaBil/output/omnitrix-snake.svg" width="100%" alt="Omnitrix Contribution Snake" />
+
+<br /><br />
+
+<img src="./assets/omnitrix-divider.svg" width="100%" alt="" />
+
+<br />
+
+<!-- ================= ACTIVE TRANSFORMATIONS (TECH STACK) ================= -->
+<img src="./assets/alien-roster.svg" width="100%" alt="Active Transformations — Ben 10 Tech Stack Matrix" />
 
 <br /><br />
 
