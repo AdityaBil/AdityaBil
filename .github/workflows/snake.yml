@@ -21,7 +21,7 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/omnitrix-snake.svg?color_snake="#5eff1c"&color_dots="#121d16,#124022,#1f7a38,#39d926,#7dff4d"
+            dist/omnitrix-snake.svg?color_snake=%235eff1c&color_dots=%23121d16,%23124022,%231f7a38,%2339d926,%237dff4d
 
       - name: Push snake SVG to output branch
         uses: crazy-max/ghaction-github-pages@v4
