@@ -138,15 +138,9 @@
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=AdityaBil&bg_color=09100d&color=7da38a&line=5eff1c&point=d4ff8f&area=true&area_color=1a4d28&title_color=5eff1c&border_color=1e3828&radius=12&hide_border=false&custom_title=OMNITRIX+ACTIVITY+PULSE" width="100%" alt="AdityaBil Contribution Activity Pulse" />
 
-<!--
-  OPTIONAL: Contribution Grid Snake (Omnitrix Green Edition)
-  1. Push .github/workflows/snake.yml to your AdityaBil/AdityaBil repo.
-  2. Run the "Generate Omnitrix Snake" workflow once in the Actions tab.
-  3. Uncomment the lines below to display it live!
-
 <br /><br />
+
 <img src="https://raw.githubusercontent.com/AdityaBil/AdityaBil/output/omnitrix-snake.svg" width="100%" alt="Omnitrix Contribution Snake" />
--->
 
 <br /><br />
 
