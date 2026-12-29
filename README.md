@@ -121,25 +121,7 @@
 
 <br />
 
-<!-- ================= LIVE TELEMETRY (STATS) ================= -->
-### <img src="https://img.shields.io/badge/TELEMETRY-LIVE_STREAM-0b1510?style=flat-square&labelColor=00e5a0&color=0b1510" alt="Telemetry" />&nbsp; Omnitrix Signal Stats
-
-<br />
-
-<img height="168" src="https://github-readme-stats-eight-theta.vercel.app/api?username=AdityaBil&show_icons=true&hide_border=false&bg_color=09100d&border_color=1e3828&title_color=5eff1c&icon_color=00e5a0&text_color=d3fadf&ring_color=5eff1c&include_all_commits=true" alt="AdityaBil GitHub Stats" />
-&nbsp;
-<img height="168" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=AdityaBil&layout=compact&langs_count=6&hide_border=false&bg_color=09100d&border_color=1e3828&title_color=5eff1c&text_color=d3fadf" alt="AdityaBil Top Languages" />
-
-<br /><br />
-
-<img height="168" src="https://streak-stats.demolab.com/?user=AdityaBil&hide_border=false&background=09100d&border=1e3828&stroke=1e3828&ring=5eff1c&fire=5eff1c&currStreakNum=f0fdf4&sideNums=d3fadf&currStreakLabel=00e5a0&sideLabels=7da38a&dates=638770" alt="AdityaBil Contribution Streak" />
-
-<br /><br />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=AdityaBil&bg_color=09100d&color=7da38a&line=5eff1c&point=d4ff8f&area=true&area_color=1a4d28&title_color=5eff1c&border_color=1e3828&radius=12&hide_border=false&custom_title=OMNITRIX+ACTIVITY+PULSE" width="100%" alt="AdityaBil Contribution Activity Pulse" />
-
-<br /><br />
-
+<!-- ================= CONTRIBUTION SNAKE ================= -->
 <img src="https://raw.githubusercontent.com/AdityaBil/AdityaBil/output/omnitrix-snake.svg" width="100%" alt="Omnitrix Contribution Snake" />
 
 <br /><br />
